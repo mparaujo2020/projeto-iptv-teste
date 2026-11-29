@@ -1,1 +1,5 @@
-
+#EXTM3U
+#EXTINF:-1 tvg-name="CO: CARACOL [720p]" group-title="LV: COLOMBIA [1080p]",CO: CARACOL [720p]
+http://freeiptv.ottc.xyz:80/live/492337399551/875187979271/50021.ts
+#EXTINF:-1 tvg-name="HINDI: AND FLIX [1080p]" group-title="AS: INDIA MOVIES [1080p]",HINDI: AND FLIX [1080p]
+http://freeiptv.ottc.xyz:80/live/492337399551/875187979271/55710.ts
