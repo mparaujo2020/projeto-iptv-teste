@@ -1,3 +1,16 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Canal Teste 4" group-title="TESTE",Canal Teste 4 - Apple BipBop
-https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HINDI: AND FLIX [1080p]" tvg-logo="https://francoisa.win/channel-logo.php?k=U2FsdGVkX1%2BdsYdimy1L3RhPuWMfNL7KuzmfW49O5G23%2FYuNWVXLZKD4Bo4OI%2FhNC7zSt8CUCvRJK7MP9Bshgg%3D%3D" group-title="AS: INDIA MOVIES [1080p]",HINDI: AND FLIX [1080p]
+http://freeiptv.ottc.xyz:80/live/492337399551/875187979271/55710.ts
+#EXTINF:-1 tvg-id="" tvg-name="HINDI: AND FLIX HINDI [1080p]" tvg-logo="https://francoisa.win/channel-logo.php?k=U2FsdGVkX18AFwBT5j02hu7qKvGkC30222NKwWVvhDQB%2Fz5FADETRSwz1SMT2rEksYzGAA%2Bs9k0ux3H0LdnIiQ%3D%3D" group-title="AS: INDIA MOVIES [1080p]",HINDI: AND FLIX HINDI [1080p]
+http://freeiptv.ottc.xyz:80/live/492337399551/875187979271/55711.ts
+#EXTINF:-1 tvg-id="" tvg-name="HINDI: AND PICTURES [1080p]" tvg-logo="https://francoisa.win/channel-logo.php?k=U2FsdGVkX1%2BpHL%2FBa%2BNXkbF7j8LhilDCttf2R2z960jAEdbyfNVH36YDueO57Av8zo%2BPtrZ1Kk2qqXthWTj44w%3D%3D" group-title="AS: INDIA MOVIES [1080p]",HINDI: AND PICTURES [1080p]
+http://freeiptv.ottc.xyz:80/live/492337399551/875187979271/55712.ts
+
+#Colombia
+#EXTINF:-1 tvg-id="" tvg-name="CO: CARACOL [720p]" tvg-logo="https://francoisa.win/channel-logo.php?k=U2FsdGVkX1%2B4GPCxXOX1eZVdSpNQLAuirJ1gTuNmUW0AQ3D3XZjzax2sCc98PvpFzyv8eohZBwW943UkhX1A0A%3D%3D" group-title="LV: COLOMBIA [1080p]",CO: CARACOL [720p]
+http://freeiptv.ottc.xyz:80/live/492337399551/875187979271/50021.ts
+#EXTINF:-1 tvg-id="" tvg-name="CO: CARACOL INTERNATIONAL [1080p]" tvg-logo="https://francoisa.win/channel-logo.php?k=U2FsdGVkX19s303GZAD%2B65SayAsG5uaFwVe74hc85OcFEtJRw0zxxMKvTDZ0AgygCbthSx6C2iKZrvMEpWAuRA%3D%3D" group-title="LV: COLOMBIA [1080p]",CO: CARACOL INTERNATIONAL [1080p]
+http://freeiptv.ottc.xyz:80/live/492337399551/875187979271/50022.ts
+
+#--------------------------------------------------------------------------------------------------------------------------------------
+#BRASIL
